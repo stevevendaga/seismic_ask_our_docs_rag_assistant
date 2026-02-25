@@ -1,0 +1,9 @@
+langchain
+sentence-transformers
+python-dotenv
+tiktoken
+openai
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain_openai
